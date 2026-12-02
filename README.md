@@ -8,6 +8,7 @@ A directory of [Paseo](https://paseo.sh/) plugins developed or maintained by Fro
 
 | Plugin | What it does | Declared Paseo versions | Clients |
 | --- | --- | --- | --- |
+| [Antigravity Auto Continue](https://github.com/frowang-ai/paseo-agy-auto-continue) | Send `继续` when an Antigravity turn stops with the canceled tool-step error | `>=0.17.0` | Server-side, on the daemon running Antigravity |
 | [Coding Quota](https://github.com/frowang-ai/paseo-coding-quota) | Kimi, GLM, Codex, and Command Code usage in Paseo's quota UI and a detailed account dashboard | `>=0.11.0` | Desktop, web, mobile |
 | [Link Menu](https://github.com/frowang-ai/paseo-link-menu) | Right-click a chat link to copy its address or reveal a local file in the desktop file manager | `>=0.10.1` | Desktop; copy also on web |
 | [Quote](https://github.com/frowang-ai/paseo-quote) | Quote selected chat text, reply to a passage, or discuss it in a side chat | `>=0.10.1` | Desktop, web |
@@ -15,7 +16,7 @@ A directory of [Paseo](https://paseo.sh/) plugins developed or maintained by Fro
 | [Windows File Link Fix](https://github.com/frowang-ai/paseo-windows-file-links) | Repair Markdown file links such as `/C:/project/report.html` and copy a corrected reply's full Markdown | `>=0.13.2` | Cross-platform components; mobile unverified |
 | [Document Viewer](https://github.com/frowang-ai/paseo-document-viewer) | Open local HTML and PDF files in workspace tabs | `>=0.11.2 <0.13.0` | Desktop, web |
 
-Versions were checked against the published manifests on **2026-11-26**. They describe installation requirements, not a guarantee that every matching Paseo release has been tested. **Document Viewer currently excludes Paseo 0.13 and later.** Consult each plugin's README for current compatibility and limitations.
+The Antigravity Auto Continue manifest was checked on **2026-12-02** and the other manifests on **2026-11-26**. These ranges describe installation requirements. **Document Viewer currently excludes Paseo 0.13 and later.** Consult each plugin's README for current compatibility and limitations.
 
 ## Link Menu preview
 
@@ -29,6 +30,7 @@ Enable plugins under **Settings → Plugins**, then run the command for the plug
 
 | Plugin | Runtime ID | Install command |
 | --- | --- | --- |
+| Antigravity Auto Continue | `paseo-agy-auto-continue` | `paseo plugin add git:frowang-ai/paseo-agy-auto-continue` |
 | Coding Quota | `paseo-coding-quota` | `paseo plugin add git:frowang-ai/paseo-coding-quota` |
 | Link Menu | `link-menu` | `paseo plugin add git:frowang-ai/paseo-link-menu` |
 | Quote | `quote` | `paseo plugin add git:frowang-ai/paseo-quote` |

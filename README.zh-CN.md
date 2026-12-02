@@ -8,6 +8,7 @@
 
 | 插件 | 用途 | 声明支持的 Paseo 版本 | 客户端 |
 | --- | --- | --- | --- |
+| [Antigravity Auto Continue](https://github.com/frowang-ai/paseo-agy-auto-continue) | Antigravity 因工具步骤被取消而停下时，自动发送「继续」 | `>=0.17.0` | 服务端，安装在运行 Antigravity 的 Paseo 主机上 |
 | [Coding Quota](https://github.com/frowang-ai/paseo-coding-quota) | 在 Paseo 额度界面及详细面板中查看 Kimi、GLM、Codex 和 Command Code 的账户用量 | `>=0.11.0` | 桌面、网页、移动端 |
 | [Link Menu](https://github.com/frowang-ai/paseo-link-menu) | 右键聊天链接，复制实际地址或在桌面文件管理器中定位本地文件 | `>=0.10.1` | 桌面；网页支持复制 |
 | [Quote](https://github.com/frowang-ai/paseo-quote) | 引用选中的聊天文字、针对段落回复，或开启侧边对话 | `>=0.10.1` | 桌面、网页 |
@@ -15,7 +16,7 @@
 | [Windows File Link Fix](https://github.com/frowang-ai/paseo-windows-file-links) | 修复盘符前多一个斜杠的 Markdown 文件链接，并复制修正后单条回复的完整 Markdown | `>=0.13.2` | 使用跨平台组件；移动端尚未验证 |
 | [Document Viewer](https://github.com/frowang-ai/paseo-document-viewer) | 在工作区标签页中查看本地 HTML 和 PDF | `>=0.11.2 <0.13.0` | 桌面、网页 |
 
-以上版本范围于 **2026-11-26** 根据已发布的插件清单核对，表示安装要求，不代表范围内每个 Paseo 版本都经过实测。**Document Viewer 目前不支持 Paseo 0.13 及以上版本。** 最新兼容性和限制请以各插件 README 为准。
+Antigravity Auto Continue 的版本要求于 **2026-12-02** 根据已发布的清单核对，其他插件的核对日期为 **2026-11-26**。表中列出的是安装要求。**Document Viewer 目前不支持 Paseo 0.13 及以上版本。** 最新兼容性和限制请以各插件 README 为准。
 
 ## Link Menu 效果预览
 
@@ -29,6 +30,7 @@
 
 | 插件 | 运行 ID | 安装命令 |
 | --- | --- | --- |
+| Antigravity Auto Continue | `paseo-agy-auto-continue` | `paseo plugin add git:frowang-ai/paseo-agy-auto-continue` |
 | Coding Quota | `paseo-coding-quota` | `paseo plugin add git:frowang-ai/paseo-coding-quota` |
 | Link Menu | `link-menu` | `paseo plugin add git:frowang-ai/paseo-link-menu` |
 | Quote | `quote` | `paseo plugin add git:frowang-ai/paseo-quote` |
